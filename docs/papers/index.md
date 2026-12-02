@@ -10,6 +10,8 @@
 
 ### 2026 年 12 月
 
+- 12/03　[MRSF-TDDFT で光電環状反応を XMS-CASPT2 と比べる](2026/2026-12-03.md)　`スピン反転・多参照TDDFT` `励起状態` `ベンチマーク`
+    - Journal of Chemical Theory and Computation
 - 12/01　[MRSF-TDDFT で円二色性を計算する：閉殻からジラジカルまで](2026/2026-12-01.md)　`スピン反転・多参照TDDFT` `励起状態` `方法論`
     - ChemRxiv（プレプリント、査読前）
 
