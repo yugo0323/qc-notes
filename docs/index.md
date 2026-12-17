@@ -25,8 +25,8 @@ hide:
 <!-- PICKUP:START -->
 <div class="qc-pickup">
 <span class="qc-chip qc-chip--paper">論文紹介</span>
-<p class="qc-pickup__title"><a href="papers/2026/2026-12-16/">スピン純粋なスピン反転法 ROSA-xTDA の提案</a></p>
-<p class="qc-pickup__meta">2026.12.16　ChemRxiv（プレプリント、査読前）</p>
+<p class="qc-pickup__title"><a href="papers/2026/2026-12-17/">重要論文：Fe(II) 錯体のスピン分裂を CASPT2 で測る</a></p>
+<p class="qc-pickup__meta">2026.12.17　The Journal of Chemical Physics</p>
 </div>
 <!-- PICKUP:END -->
 
@@ -34,12 +34,12 @@ hide:
 
 <!-- NEWS:START -->
 <ul class="qc-news">
+<li><span class="qc-news__date">2026.12.17</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-17/">重要論文：Fe(II) 錯体のスピン分裂を CASPT2 で測る</a></li>
 <li><span class="qc-news__date">2026.12.16</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-16/">スピン純粋なスピン反転法 ROSA-xTDA の提案</a></li>
 <li><span class="qc-news__date">2026.12.15</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-15/">混合参照スピン反転法を CIS(D)・ADC(2)・CC2 へ</a></li>
 <li><span class="qc-news__date">2026.12.14</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-14/">MRSF-TDDFT に空間アンサンブルを加えた ens-MRSF（改訂版）</a></li>
 <li><span class="qc-news__date">2026.12.13</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-13/">CASSCF の活性軌道を回して、波動関数を少ない CSF で表す</a></li>
 <li><span class="qc-news__date">2026.12.12</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-12/">共有結合型薬剤の反応障壁：CCSD と DMRG で見る誤差の相殺</a></li>
-<li><span class="qc-news__date">2026.12.11</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-11/">MRSF-TDDFT で一重項–三重項ギャップを測る：OLED 発光体のベンチマーク</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--course">講義ノート</span><a href="courses/qc-theory/24-spin-orbit-coupling/">量子化学の理論 第 24 回「スピン軌道相互作用と項間交差」を公開しました（全 24 回がそろいました）</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--info">新しいページ</span><a href="fields/">「研究分野」を公開しました（10 分野の雰囲気と常識を、図と 3D 図で紹介）</a></li>
 </ul>
