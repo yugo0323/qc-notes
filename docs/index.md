@@ -25,8 +25,8 @@ hide:
 <!-- PICKUP:START -->
 <div class="qc-pickup">
 <span class="qc-chip qc-chip--paper">論文紹介</span>
-<p class="qc-pickup__title"><a href="papers/2026/2026-12-24/">EOM-CCSD の解析的な非断熱結合とスピン反転への拡張</a></p>
-<p class="qc-pickup__meta">2026.12.24　ChemRxiv（プレプリント、査読前）</p>
+<p class="qc-pickup__title"><a href="papers/2026/2026-12-25/">軌道の選び直しで FeMoCo の DMRG 記録を更新</a></p>
+<p class="qc-pickup__meta">2026.12.25　arXiv（プレプリント、査読前）</p>
 </div>
 <!-- PICKUP:END -->
 
@@ -34,12 +34,12 @@ hide:
 
 <!-- NEWS:START -->
 <ul class="qc-news">
+<li><span class="qc-news__date">2026.12.25</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-25/">軌道の選び直しで FeMoCo の DMRG 記録を更新</a></li>
 <li><span class="qc-news__date">2026.12.24</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-24/">EOM-CCSD の解析的な非断熱結合とスピン反転への拡張</a></li>
 <li><span class="qc-news__date">2026.12.23</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-23/">DMRG-CASSCF の解析的な核勾配と非断熱結合</a></li>
 <li><span class="qc-news__date">2026.12.22</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-22/">開殻系に使える MC-srDFT 線形応答：Ni 水和イオンで検証</a></li>
 <li><span class="qc-news__date">2026.12.21</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-21/">波動関数＋短距離DFTは励起状態でどこまで効くか</a></li>
 <li><span class="qc-news__date">2026.12.20</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-20/">Fe(II) 錯体のスピンクロスオーバー温度を NEVPT2 で予測する</a></li>
-<li><span class="qc-news__date">2026.12.19</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-19/">局所 CCSD(T) に解析的な核勾配を付ける：LNO-CCSD(T)</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--course">講義ノート</span><a href="courses/qc-theory/24-spin-orbit-coupling/">量子化学の理論 第 24 回「スピン軌道相互作用と項間交差」を公開しました（全 24 回がそろいました）</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--info">新しいページ</span><a href="fields/">「研究分野」を公開しました（10 分野の雰囲気と常識を、図と 3D 図で紹介）</a></li>
 </ul>
