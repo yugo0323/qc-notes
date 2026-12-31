@@ -25,8 +25,8 @@ hide:
 <!-- PICKUP:START -->
 <div class="qc-pickup">
 <span class="qc-chip qc-chip--paper">論文紹介</span>
-<p class="qc-pickup__title"><a href="papers/2026/2026-12-30/">分子を断片の状態で組み立てる励起子繰り込み法</a></p>
-<p class="qc-pickup__meta">2026.12.30　arXiv（プレプリント、査読前）</p>
+<p class="qc-pickup__title"><a href="papers/2026/2026-12-31/">L-PDFT で遷移双極子モーメントを解析的に計算</a></p>
+<p class="qc-pickup__meta">2026.12.31　ChemRxiv（プレプリント、査読前）</p>
 </div>
 <!-- PICKUP:END -->
 
@@ -34,12 +34,12 @@ hide:
 
 <!-- NEWS:START -->
 <ul class="qc-news">
+<li><span class="qc-news__date">2026.12.31</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-31/">L-PDFT で遷移双極子モーメントを解析的に計算</a></li>
 <li><span class="qc-news__date">2026.12.30</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-30/">分子を断片の状態で組み立てる励起子繰り込み法</a></li>
 <li><span class="qc-news__date">2026.12.29</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-29/">2 電子密度行列の変分法を自動生成し GPU で解く</a></li>
 <li><span class="qc-news__date">2026.12.28</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-28/">共鳴ラマン強度を減衰応答理論で解析的に計算する</a></li>
 <li><span class="qc-news__date">2026.12.27</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-27/">スピンを混ぜる量子線形応答でフラストレート系を計算</a></li>
 <li><span class="qc-news__date">2026.12.25</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-25/">軌道の選び直しで FeMoCo の DMRG 記録を更新</a></li>
-<li><span class="qc-news__date">2026.12.24</span><span class="qc-chip qc-chip--paper">論文紹介</span><a href="papers/2026/2026-12-24/">EOM-CCSD の解析的な非断熱結合とスピン反転への拡張</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--course">講義ノート</span><a href="courses/qc-theory/24-spin-orbit-coupling/">量子化学の理論 第 24 回「スピン軌道相互作用と項間交差」を公開しました（全 24 回がそろいました）</a></li>
 <li><span class="qc-news__date">2026.11.19</span><span class="qc-chip qc-chip--info">新しいページ</span><a href="fields/">「研究分野」を公開しました（10 分野の雰囲気と常識を、図と 3D 図で紹介）</a></li>
 </ul>
